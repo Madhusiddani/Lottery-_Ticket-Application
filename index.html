@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lottery Prize App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Lottery Prize Application</h1>
+
+    <div class="ticket-section">
+      <h2>Your Ticket</h2>
+      <p id="ticket-number">----</p>
+      <button id="buy-btn">Buy Ticket 🎟️</button>
+    </div>
+
+    <div class="draw-section">
+      <h2>Winning Number</h2>
+      <p id="winning-number">----</p>
+      <button id="draw-btn">Draw Lottery 🎯</button>
+    </div>
+
+    <div class="result" id="result-msg"></div>
+    <div class="prize" id="prize-msg"></div>
+  </div>
+
+  <canvas id="confetti"></canvas>
+
+  <!-- Confetti JS -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
